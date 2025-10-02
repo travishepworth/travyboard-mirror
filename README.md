@@ -27,7 +27,7 @@ All dependencies are included as submodules (save for gcc).
 
 ### Features
 
-- Magnetic 3d printed case
+- Magnetic 3d printed case: [source](https://cad.onshape.com/documents/85be06b1700996e37f711588/w/e2a6812254d28653ae237cfb/e/5f5ac9c34a74e726287e9f20?renderMode=0&uiState=68ded9fff46771c970db0703)
 - Magnetic Travel connector for easy packing
 - 3x6 matrix with 3 button thumb clusters and 2 mode keys
 - Custom Firmware (wip) - very solid right now but not the most modular
