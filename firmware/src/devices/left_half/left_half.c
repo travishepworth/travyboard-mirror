@@ -50,7 +50,7 @@ int main(void) {
           last_send_ms = current_ms;
         }
         // Always update previous_state to prevent spam retries
-        matrix_copy(&previous_state, state);
+        matrix_copy(&previous_state, &state);
       }
     }
 

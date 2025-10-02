@@ -49,10 +49,10 @@ int main(void) {
         matrix_clear(&incoming_state);
 
         if (receive_uart_report(&incoming_state, &uart_report)) {
-          matrix_copy(&left_state, incoming_state);
+          matrix_copy(&left_state, &incoming_state);
         }
       }
-      matrix_copy(&true_state, left_state);
+      matrix_copy(&true_state, &left_state);
 
       matrix_read(&right_state, &metadata);
       debounce_matrix(&right_state, &debounce_state);
